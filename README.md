@@ -19,14 +19,17 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=C,python,java,javascript,sql" />
+  <img src="https://skillicons.dev/icons?i=c,python,java,javascript,sql" />
 </p>
+
+C | Python | Java | JavaScript | SQL
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
 </p>
+TensorFlow | Pytorch
 
 - Machine Learning
 - Deep Learning
@@ -53,6 +56,8 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
   <img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
 </p>
 
+HTML | CSS | JavaScript | React
+
 - Responsive Web Design
 - Component-Based UI Development
 
@@ -61,6 +66,8 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
 </p>
+
+FastAPI | Flask | Django
 
 - REST API Development
 - SQLAlchemy ORM
@@ -78,6 +85,8 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
   <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" />
 </p>
 
+MySQL | Postgresql | MongoDB
+
 - Database Design
 - Query Optimization
 - Relational Database Management
@@ -87,6 +96,8 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
 <p>
   <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
 </p>
+
+AWS | Docker | Git | Github | Linux
 
 - AWS Cloud Foundations
 - Containerization
@@ -106,6 +117,8 @@ Passionate about Machine Learning, Computer Vision, Generative AI, and building 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman" />
 </p>
+
+VSCode | Pycharm | Postman
 
 - Jupyter Notebook
 - Google Colab
