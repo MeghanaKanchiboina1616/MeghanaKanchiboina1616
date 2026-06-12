@@ -1,16 +1,152 @@
-## Hi there 👋
+# Hi, I'm Meghana Kanchiboyina 👋
 
-<!--
-**MeghanaKanchiboina1616/MeghanaKanchiboina1616** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Machine Learning Engineer | B.Tech CSE (AI & ML) @ VVIT
 
-Here are some ideas to get you started:
+Passionate about Machine Learning, Computer Vision, Generative AI, and building intelligent systems that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 B.Tech CSE (AI & ML) student at VVIT (2023–2027)
+- 📊 Current CGPA: 8.96
+- 🤖 Interested in Machine Learning, Computer Vision, NLP, Generative AI and Full Stack Development
+- ☁️ AWS Certified Cloud Foundations
+- 🚀 Ex-ML Intern at TopGrade Innovation
+- 🌱 Currently learning LLMs, RAG Systems, and MLOps
+- 🎯 Goal: Become an AI/ML Engineer and contribute to impactful AI products
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=C,python,java,javascript,sql" />
+</p>
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+</p>
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing (NLP)
+- Scikit-Learn
+- Pandas
+- NumPy
+- Matplotlib
+- OpenCV
+- YOLOv8
+
+### 🧠 Generative AI & LLMs
+
+- Large Language Models (LLMs)
+- LangChain
+- Hugging Face
+- Ollama
+- Prompt Engineering
+
+### 🌐 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
+</p>
+
+- Responsive Web Design
+- Component-Based UI Development
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
+</p>
+
+- REST API Development
+- SQLAlchemy ORM
+- CRUD Operations
+- Authentication & Authorization
+- Request Validation
+- Middleware Implementation
+- Database Integration
+- Service-Oriented Architecture
+- API Testing (Postman)
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" />
+</p>
+
+- Database Design
+- Query Optimization
+- Relational Database Management
+
+### ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
+</p>
+
+- AWS Cloud Foundations
+- Containerization
+- Version Control
+- CI/CD Fundamentals
+
+### 📊 Data Science & Analytics
+
+- Data Cleaning
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Statistical Analysis
+
+### 🔧 Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman" />
+</p>
+
+- Jupyter Notebook
+- Google Colab
+- Kaggle
+- GitHub Actions
+
+### 🎯 Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Software Engineering
+
+## 🚀 Featured Projects
+
+### 🌾 AI-Powered Rice Pest Detection Platform
+- Built using YOLOv8 for real-time pest detection
+- Automated pest classification and treatment recommendations
+- End-to-end ML pipeline with model deployment
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MeghanaKanchiboina1616&show_icons=true&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeghanaKanchiboina1616&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MeghanaKanchiboina1616&theme=tokyonight" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meghana_Kanchiboina-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/meghana-kanchiboina)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/MeghanaKanchiboina1616)
+
+📧 Email: kanchiboinameghana@gmail.com
+
+
